@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-primary-bg text-text-dark font-sans antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-2 rounded-btn font-medium hover:bg-primary-hover active:bg-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary-light focus:ring-offset-2;
+  }
+  
+  .btn-outline {
+    @apply border border-primary text-primary px-6 py-2 rounded-btn font-medium hover:bg-primary-bg transition-colors focus:outline-none focus:ring-2 focus:ring-primary-light focus:ring-offset-2;
+  }
+
+  .btn-disabled {
+    @apply bg-gray-300 text-gray-500 px-6 py-2 rounded-btn font-medium cursor-not-allowed;
+  }
+
+  .card {
+    @apply bg-card rounded-card shadow-card p-6 border border-border-light;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2 border border-border-light rounded-btn focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors;
+  }
+
+  .input-error {
+    @apply border-red-500 focus:border-red-500 focus:ring-red-500;
+  }
+
+  .label {
+    @apply block text-sm font-medium text-text-dark mb-1;
+  }
+
+  .badge-green {
+    @apply px-3 py-1 bg-green-100 text-green-800 rounded-pill text-sm font-medium;
+  }
+
+  .badge-red {
+    @apply px-3 py-1 bg-red-100 text-red-800 rounded-pill text-sm font-medium;
+  }
+  
+  .badge-blood {
+    @apply px-3 py-1 bg-primary-light text-primary rounded-pill text-sm font-bold;
+  }
+}
